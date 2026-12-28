@@ -4,8 +4,8 @@ slug: das_crew
 type: docs
 menus:
   handbook:
-    weight: 11
-    parent: Agreements
+    weight: 60
+    parent: Crew
 ---
 
 
@@ -30,7 +30,7 @@ Many things that come out of DAS crew are major agreements, and don’t require 
 * Develop processes & guidelines for the handbook for areas that are voluntary and don’t need agreement (a somewhat grey area)
 * Develop interim processes for areas that urgently need some approach while an agreement is being worked on, providing the agreement is also worked on in good faith.
 
-## Limits on the Scope of Delegation
+## Out-of-Scope
 DAS Crew does not have delegated authority to:
 
 * Make anyone do any particular work. This isn’t a hierarchy or anyone’s job.

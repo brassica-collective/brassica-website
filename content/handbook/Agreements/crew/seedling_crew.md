@@ -4,8 +4,8 @@ slug: seedling_crew
 type: docs
 menus:
   handbook:
-    weight: 10
-    parent: Agreements
+    weight: 50
+    parent: Crew
 ---
 
 
@@ -16,7 +16,7 @@ The Seedling Crew goal is to establish the criteria for the purchase of a proper
 
 ## Objectives
 
-1. Determine the requirements and criteria for the initial property to be purchased by the Collective.
+* Determine the requirements and criteria for the initial property to be purchased by the Collective.
 
 ## Scope of Delegation
 The implementation of the above objectives are delegated to the Seedling Crew, who may consult with Collective participants, as per the process for minor decisions, with regard to:

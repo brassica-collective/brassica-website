@@ -4,8 +4,8 @@ slug: knowledge_gardening_crew
 type: docs
 menus:
   handbook:
-    weight: 8
-    parent: Agreements
+    weight: 20
+    parent: Crew
 ---
 
 
@@ -15,10 +15,10 @@ The following is a summary of the objectives and associated decision-making scop
 The Knowledge Gardening Crew’s goal is to document our project in ways that support us to implement our collective agreements internally, and share our processes as we learn about collective practices in public.
 
 ## Objectives
-1. Generate, maintain, and manage internal documentation that supports the implementation of our collective processes
-2. Generate, maintain, and manage public documentation to share changes in our collective processes for others to use and/or adapt
-3. Deciding when to edit or archive Handbook content that is outdated
-4. Developing processes to make using and contributing to our documentation as accessible to all participants as possible
+* Generate, maintain, and manage internal documentation that supports the implementation of our collective processes
+* Generate, maintain, and manage public documentation to share changes in our collective processes for others to use and/or adapt
+* Deciding when to edit or archive Handbook content that is outdated
+* Developing processes to make using and contributing to our documentation as accessible to all participants as possible
 
 ## Scope of Delegation
 The Knowledge Gardening Crew are delegated to make decisions needed to implement the above objectives, specifically
@@ -47,7 +47,7 @@ Given that some of the responsibilities outlined above rely on specific technica
 
 For those intervals the crew is active, updates on how the Knowledge Gardening Crew is working towards the above objectives will be included in the Crew report backs at the relevant Assembly.
 
-## Context
+## Context Questions and Assumptions
 Documentation functions to transparently record our collective decisions and processes and can help us organise the information we generate throughout the project so that all participants can access it. To remain relevant and useful, project documentation needs to be regularly tended.
 
 Examples of information that we want to document in public includes records of our decisions; legal and financial documents; retrofit designs; project-timelines; and how-to materials. Examples of internal documentation includes meeting notes; discussion threads; facilitation materials; and draft agreements.
