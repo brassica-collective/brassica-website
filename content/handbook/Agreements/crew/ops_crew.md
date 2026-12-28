@@ -4,8 +4,8 @@ slug: ops_crew
 type: docs
 menus:
   handbook:
-    weight: 12
-    parent: Agreements
+    weight: 30
+    parent: Crew
 ---
 
 
@@ -36,7 +36,7 @@ The implementation of the above objectives are delegated to the Operations Crew,
 * Ensuring that implementation of agreements and other processes are carried out.
 * Carry out operational processes specified in Brassica Collective agreements, including exercising any powers explicitly needed by those agreements (eg: offboarding a participant as per the Entry & Exit agreement)
 
-## Limits on the Scope of Delegation
+## Out-of-Scope
 Operations Crew does not have delegated authority to:
 
 * Change the participant decision making process.

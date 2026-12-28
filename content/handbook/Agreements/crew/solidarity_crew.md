@@ -4,8 +4,8 @@ slug: solidarity_crew
 type: docs
 menus:
   handbook:
-    weight: 9
-    parent: Agreements
+    weight: 10
+    parent: Crew
 ---
 
 
@@ -18,14 +18,14 @@ The Solidarity Crew defines ‘solidarity’ as an ever evolving process that re
 
 ## Objectives
 
-1. Developing standards and processes for collective acts of solidarity and political engagement
-2. Building relationships with organisations who work on the front lines of justice movements
-3. Compiling and maintaining a list of relevant resources
-4. Selecting themes to highlight areas of activism that match our collective capacity and current goals each interval
-5. Presenting opportunities to the collective aligned with the interval theme
-6. Proposing funding for participants to attend specific training
-7. An avenue of support for when navigating tensions among participants that could be alleviated by education around a specific area of broader justice movements
-8. An avenue of support for collective actions in response to the identification of barriers to participation
+* Developing standards and processes for collective acts of solidarity and political engagement
+* Building relationships with organisations who work on the front lines of justice movements
+* Compiling and maintaining a list of relevant resources
+* Selecting themes to highlight areas of activism that match our collective capacity and current goals each interval
+* Presenting opportunities to the collective aligned with the interval theme
+* Proposing funding for participants to attend specific training
+* An avenue of support for when navigating tensions among participants that could be alleviated by education around a specific area of broader justice movements
+* An avenue of support for collective actions in response to the identification of barriers to participation
 
 ## Scope of Delegation
 The implementation of the above objectives are delegated to the Solidarity Crew, who may consult with Collective participants, as per the process for minor decisions, with regard to:
